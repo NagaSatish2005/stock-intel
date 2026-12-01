@@ -1,7 +1,0 @@
-pyproject.toml
-src/stockintel.egg-info/PKG-INFO
-src/stockintel.egg-info/SOURCES.txt
-src/stockintel.egg-info/dependency_links.txt
-src/stockintel.egg-info/requires.txt
-src/stockintel.egg-info/top_level.txt
-tests/test_smoke.py
